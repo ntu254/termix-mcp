@@ -1,0 +1,16 @@
+{
+  "name": "termix-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that lets Claude control Termix through the official Termix CLI",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "termix-mcp": "server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": "github:ntu254/termix-mcp",
+  "keywords": ["termix", "mcp", "claude", "ssh", "docker"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "termix-mcp",
+  "owner": {
+    "name": "ntu254"
+  },
+  "metadata": {
+    "description": "Claude Code plugin for controlling Termix through the official Termix CLI."
+  },
+  "plugins": [
+    {
+      "name": "termix",
+      "source": "./",
+      "description": "Control Termix (SSH manager) from Claude through the official Termix CLI."
+    }
+  ]
+}
